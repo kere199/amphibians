@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Amphibians</string>
+    <string name="amphibian_title">%1$s (%2$s)</string>
+    <string name="loading_text">Fetching Amphibians...</string>
+    <string name="loading_failed">Failed to load data. Check network connection.</string>
+</resources>
